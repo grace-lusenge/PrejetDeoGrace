@@ -1,0 +1,2 @@
+﻿Seuil,Accuracy,Precision,Recall,F1_score,F1_macro,Balanced_Accuracy,Average_Precision,ROC_AUC,TN,FP,FN,TP,Cout_total,Source,Scenario,Variante
+0.5,0.9903333333333333,0.6653543307086615,0.845,0.7444933920704846,0.8697834326359388,0.9188983050847457,0.8278359124501935,0.9822190677966101,11715.0,85.0,31.0,169.0,16350.0,Experience_initiale,reference,ARLA_complet

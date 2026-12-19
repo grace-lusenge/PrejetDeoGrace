@@ -1,0 +1,26 @@
+﻿Categorie,Indicateur,Valeur
+Structure,Observations entrainement,60000.0
+Structure,Nombre de variables,170.0
+Classes,Observations negatives,59000.0
+Classes,Observations positives,1000.0
+Classes,Rapport de desequilibre,59.0
+Incompletude,Nombre de valeurs manquantes,850015.0
+Incompletude,Taux global de valeurs manquantes (%),8.333480392156863
+Incompletude,Observations incompletes,59409.0
+Distribution,Variables fortement asymetriques,163.0
+Correlations,Paires comparables,14192.0
+Correlations,Difference moyenne Pearson-Spearman,0.171992216984826
+Correlations,Divergences superieures ou egales a 0.30,3020.0
+Redondance,Paires potentiellement redondantes,127.0
+Complementarite,Paires avec complementarite,105.0
+Dependances,Fortes dependances des masques,3051.0
+PCA,Composantes pour 70.0%,13.0
+PCA,Composantes pour 80.0%,24.0
+PCA,Composantes pour 85.0%,33.0
+PCA,Composantes pour 90.0%,44.0
+PCA,Composantes pour 95.0%,63.0
+PCA,Composantes pour 99.0%,102.0
+Discrimination,AUC - Score_anomalie,0.962383152542373
+Discrimination,AUC - Indice_qualite,0.9585372288135593
+Discrimination,AUC - Score_incompletude,0.6767947372881356
+Discrimination,AUC - Score_desaccord,0.5181849915254237

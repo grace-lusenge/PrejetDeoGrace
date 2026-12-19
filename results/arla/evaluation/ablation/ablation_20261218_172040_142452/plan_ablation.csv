@@ -1,0 +1,36 @@
+﻿Scenario,Variante,Description,Statut
+reference,ARLA_complet,Toutes les composantes actives,REFERENCE_DISPONIBLE
+reference,Sans_qualite,Neutralisation de la qualite informationnelle,A_EXECUTER
+reference,Sans_fiabilite,Neutralisation de la fiabilite des etiquettes,A_EXECUTER
+reference,Sans_compensation,Suppression de la compensation des classes,A_EXECUTER
+reference,Sans_adaptation,Suppression de l'adaptation dynamique,A_EXECUTER
+reference,Sans_perte_robuste,Utilisation de l'entropie croisee classique,A_EXECUTER
+reference,MLP_controle,Reseau neuronal sans les mecanismes adaptatifs,A_EXECUTER
+mcar_20,ARLA_complet,Toutes les composantes actives,REFERENCE_DISPONIBLE
+mcar_20,Sans_qualite,Neutralisation de la qualite informationnelle,A_EXECUTER
+mcar_20,Sans_fiabilite,Neutralisation de la fiabilite des etiquettes,A_EXECUTER
+mcar_20,Sans_compensation,Suppression de la compensation des classes,A_EXECUTER
+mcar_20,Sans_adaptation,Suppression de l'adaptation dynamique,A_EXECUTER
+mcar_20,Sans_perte_robuste,Utilisation de l'entropie croisee classique,A_EXECUTER
+mcar_20,MLP_controle,Reseau neuronal sans les mecanismes adaptatifs,A_EXECUTER
+gaussien_20,ARLA_complet,Toutes les composantes actives,REFERENCE_DISPONIBLE
+gaussien_20,Sans_qualite,Neutralisation de la qualite informationnelle,A_EXECUTER
+gaussien_20,Sans_fiabilite,Neutralisation de la fiabilite des etiquettes,A_EXECUTER
+gaussien_20,Sans_compensation,Suppression de la compensation des classes,A_EXECUTER
+gaussien_20,Sans_adaptation,Suppression de l'adaptation dynamique,A_EXECUTER
+gaussien_20,Sans_perte_robuste,Utilisation de l'entropie croisee classique,A_EXECUTER
+gaussien_20,MLP_controle,Reseau neuronal sans les mecanismes adaptatifs,A_EXECUTER
+symetrique_05,ARLA_complet,Toutes les composantes actives,REFERENCE_DISPONIBLE
+symetrique_05,Sans_qualite,Neutralisation de la qualite informationnelle,A_EXECUTER
+symetrique_05,Sans_fiabilite,Neutralisation de la fiabilite des etiquettes,A_EXECUTER
+symetrique_05,Sans_compensation,Suppression de la compensation des classes,A_EXECUTER
+symetrique_05,Sans_adaptation,Suppression de l'adaptation dynamique,A_EXECUTER
+symetrique_05,Sans_perte_robuste,Utilisation de l'entropie croisee classique,A_EXECUTER
+symetrique_05,MLP_controle,Reseau neuronal sans les mecanismes adaptatifs,A_EXECUTER
+combine_mnar_c3,ARLA_complet,Toutes les composantes actives,REFERENCE_DISPONIBLE
+combine_mnar_c3,Sans_qualite,Neutralisation de la qualite informationnelle,A_EXECUTER
+combine_mnar_c3,Sans_fiabilite,Neutralisation de la fiabilite des etiquettes,A_EXECUTER
+combine_mnar_c3,Sans_compensation,Suppression de la compensation des classes,A_EXECUTER
+combine_mnar_c3,Sans_adaptation,Suppression de l'adaptation dynamique,A_EXECUTER
+combine_mnar_c3,Sans_perte_robuste,Utilisation de l'entropie croisee classique,A_EXECUTER
+combine_mnar_c3,MLP_controle,Reseau neuronal sans les mecanismes adaptatifs,A_EXECUTER

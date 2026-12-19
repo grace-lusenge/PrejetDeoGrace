@@ -1,0 +1,3 @@
+﻿Partition,Observations,Variables,Classe_negative,Classe_positive,Valeurs_manquantes,Taux_manquant_pct,Desequilibre,Classe_positive_pct
+Apprentissage,48000,170,47200,800,679122,8.322573529411764,59.0,1.6666666666666667
+Validation,12000,170,11800,200,170893,8.377107843137255,59.0,1.6666666666666667

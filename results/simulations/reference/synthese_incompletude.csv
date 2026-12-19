@@ -1,0 +1,4 @@
+﻿Ensemble,Cellules_totales,Valeurs_manquantes,Valeurs_observees,Taux_manquant_pct,Observations_incompletes
+Apprentissage,8160000,679122,7480878,8.322573529411764,47525
+Validation,2040000,170893,1869107,8.377107843137255,11884
+Test,2720000,228680,2491320,8.40735294117647,15835

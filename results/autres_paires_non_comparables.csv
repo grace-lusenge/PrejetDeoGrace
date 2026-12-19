@@ -1,0 +1,5 @@
+﻿Variable_1,Variable_2,Observations_communes,Valeurs_distinctes_V1,Valeurs_distinctes_V2,Cause
+ab_000,ay_001,13631,29,1,Variable 2 constante
+ab_000,ay_002,13631,29,1,Variable 2 constante
+ay_001,cr_000,13631,1,74,Variable 1 constante
+ay_002,cr_000,13631,1,74,Variable 1 constante

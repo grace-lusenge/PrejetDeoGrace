@@ -1,0 +1,12 @@
+﻿Verification,Resultat
+Dimensions apprentissage coherentes,VALIDE
+Dimensions validation coherentes,VALIDE
+Apprentissage sans NaN ni infini,VALIDE
+Validation sans NaN ni infini,VALIDE
+Valeurs apprentissage dans les bornes,VALIDE
+Valeurs validation dans les bornes,VALIDE
+Masque apprentissage exact,VALIDE
+Masque validation exact,VALIDE
+Imputation apprentissage correcte,VALIDE
+Imputation validation correcte,VALIDE
+Echelles strictement positives,VALIDE

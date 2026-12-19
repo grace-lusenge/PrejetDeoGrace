@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Données{% endblock %}{% block section %}Jeux de données{% endblock %}
+{% block content %}
+<div class="heading"><div><h1>Jeux de données</h1><p>Importez les fichiers APS ou d'autres tableaux numériques au format CSV.</p></div></div>
+<section class="card"><h2>Importer un fichier</h2><form method="post" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}"><label for="fichier">Fichier CSV</label><input id="fichier" type="file" name="fichier" accept=".csv,text/csv" required><p class="hint">Maximum 160 Mio, 100 000 lignes et 501 colonnes. Les valeurs na, NaN et les champs vides sont conservés comme manquants.</p><button class="button" type="submit">Importer</button></form></section>
+<section class="card"><h2>Fichiers disponibles</h2>{% if jeux %}<div class="scroll"><table><thead><tr><th>Fichier</th><th>Observations</th><th>Colonnes</th><th>Valeurs manquantes</th></tr></thead><tbody>{% for j in jeux %}<tr><td>{{ j.nom }}<details><summary>Colonnes</summary><small>{{ j.noms_colonnes|join(', ') }}</small></details></td><td>{{ j.lignes }}</td><td>{{ j.colonnes }}</td><td>{{ j.manquantes }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">Aucun fichier importé.</p>{% endif %}</section>
+{% endblock %}

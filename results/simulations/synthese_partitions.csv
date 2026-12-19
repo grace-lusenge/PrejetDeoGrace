@@ -1,0 +1,4 @@
+﻿Ensemble,Observations,Classe_negative,Classe_positive,Taux_positif_pct
+Apprentissage,48000,47200,800,1.6666666666666667
+Validation,12000,11800,200,1.6666666666666667
+Test,16000,15625,375,2.34375

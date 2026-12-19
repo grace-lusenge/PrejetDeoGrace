@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% block title %}Entraînement{% endblock %}{% block section %}Entraînement{% endblock %}
+{% block content %}
+<div class="heading"><div><h1>Entraînement ARLA</h1><p>Construire un nouveau modèle binaire sur CPU avec validation interne.</p></div></div>
+<section class="card"><h2>Configuration</h2><form method="post"><input type="hidden" name="csrf" value="{{ csrf }}">{% include '_dataset.html' %}
+<div class="formgrid">
+<div><label for="cible">Colonne cible</label><input id="cible" name="cible" value="class" required></div>
+<div><label for="positive">Étiquette positive</label><input id="positive" name="positive" value="pos" required><small class="hint">Pour des étiquettes numériques, saisissez 1.</small></div>
+<div><label for="exclure">Colonnes à exclure</label><input id="exclure" name="exclure" placeholder="id, date"></div>
+<div><label for="epochs">Époques maximales</label><input id="epochs" name="epochs" type="number" min="1" max="300" value="60" required></div>
+<div><label for="batch_size">Taille du lot</label><input id="batch_size" name="batch_size" type="number" min="16" max="1024" value="256" required></div>
+<div><label for="n_splits">Plis de fiabilité OOF</label><input id="n_splits" name="n_splits" type="number" min="2" max="10" value="5" required></div>
+<div><label for="n_jobs">Threads CPU</label><input id="n_jobs" name="n_jobs" type="number" min="1" max="4" value="4" required></div>
+<div><label for="random_state">Graine aléatoire</label><input id="random_state" name="random_state" type="number" min="0" max="2147483647" value="42" required></div>
+</div>
+<div class="alert info">Le calcul peut durer plusieurs minutes ou davantage. Sélectionnez uniquement des données de développement, jamais le test officiel. Les métriques de validation servent à l'arrêt anticipé et ne remplacent pas une évaluation indépendante.</div>
+<button class="button" {{ 'disabled' if not jeux }}>Démarrer l'entraînement</button></form></section>
+<section class="card"><h2>Historique des travaux</h2>{% if travaux %}<div class="scroll"><table><thead><tr><th>Date</th><th>État</th><th>Rapport</th></tr></thead><tbody>{% for t in travaux %}<tr><td>{{ t.date[:19]|replace('T',' ') }}</td><td><span class="status {{ t.etat }}">{{ t.etat|replace('_',' ') }}</span></td><td><a href="{{ url_for('travail',identifiant=t.id) }}">Consulter →</a></td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">Pas encore de travail.</p>{% endif %}</section>
+{% endblock %}

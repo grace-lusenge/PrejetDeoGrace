@@ -1,0 +1,2 @@
+﻿Seuil,Accuracy,Precision,Recall,F1_score,F1_macro,Balanced_Accuracy,Average_Precision,ROC_AUC,TN,FP,FN,TP,Cout_total,Temps_entrainement,Epoques,Meilleure_epoque,Source,Scenario,Variante
+0.5,0.991,0.7017543859649122,0.8,0.7476635514018691,0.8715409221458692,0.8971186440677966,0.8248953427743799,0.9674983050847457,11732,68,40,160,20680,58.900969899958,30,15,Nouvel_entrainement,symetrique_05,MLP_controle

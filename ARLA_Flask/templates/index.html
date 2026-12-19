@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Tableau de bord{% endblock %}
+{% block content %}
+<div class="heading"><div><p class="eyebrow">ESPACE DE RECHERCHE</p><h1>Tableau de bord</h1><p>Analyse, entraînement et prédiction sur données tabulaires bruitées et incomplètes.</p></div><a class="button" href="{{ url_for('donnees') }}">Importer un CSV</a></div>
+<div class="stats">
+<div class="card stat"><span>Jeux de données</span><strong>{{ jeux|length }}</strong><small>Fichiers CSV importés</small></div>
+<div class="card stat"><span>Modèles locaux</span><strong>{{ modeles|length }}</strong><small>Checkpoints disponibles</small></div>
+<div class="card stat"><span>Entraînements terminés</span><strong>{{ travaux|selectattr('etat','equalto','termine')|list|length }}</strong><small>Sessions avec résultats</small></div>
+</div>
+{% if not modeles %}<div class="alert info"><b>Aucun modèle sauvegardé.</b> Importez votre checkpoint ARLA avec <code>python importer_modele.py</code>, ou entraînez un nouveau modèle.</div>{% endif %}
+<div class="columns">
+<section class="card"><h2>Commencer une analyse</h2><p>Importer un fichier, examiner les valeurs manquantes et les valeurs atypiques.</p><a class="link" href="{{ url_for('qualite') }}">Analyser la qualité →</a></section>
+<section class="card"><h2>Utiliser un modèle</h2><p>Obtenir des scores de classe et télécharger les prédictions.</p><a class="link" href="{{ url_for('prediction') }}">Lancer une prédiction →</a></section>
+</div>
+<section class="card"><div class="card-head"><h2>Derniers entraînements</h2><a class="link" href="{{ url_for('entrainement') }}">Nouvel entraînement →</a></div>
+{% if travaux %}<div class="scroll"><table><thead><tr><th>Date</th><th>État</th><th>Résultat</th></tr></thead><tbody>{% for t in travaux[:8] %}<tr><td>{{ t.date[:19]|replace('T',' ') }}</td><td><span class="status {{ t.etat }}">{{ t.etat|replace('_',' ') }}</span></td><td><a href="{{ url_for('travail',identifiant=t.id) }}">Consulter</a></td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">Aucun entraînement enregistré dans cette application.</p>{% endif %}</section>
+{% endblock %}

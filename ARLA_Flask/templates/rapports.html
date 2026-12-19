@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Rapports{% endblock %}{% block section %}Rapports{% endblock %}
+{% block content %}
+<div class="heading"><div><h1>Rapports</h1><p>Télécharger les résultats réellement calculés et enregistrés par l'application.</p></div></div>
+<section class="card"><h2>Exports CSV</h2>{% if exports %}<div class="scroll"><table><thead><tr><th>Fichier</th><th>Action</th></tr></thead><tbody>{% for f in exports %}<tr><td>{{ f }}</td><td><a href="{{ url_for('export_csv',nom=f) }}">Télécharger ↓</a></td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">Aucun rapport d'audit ou de prédiction.</p>{% endif %}</section>
+<section class="card"><h2>Rapports d'entraînement</h2>{% if travaux %}<div class="scroll"><table><thead><tr><th>Date</th><th>État</th><th>Rapport complet</th></tr></thead><tbody>{% for t in travaux %}<tr><td>{{ t.date[:19]|replace('T',' ') }}</td><td>{{ t.etat|replace('_',' ') }}</td><td><a href="{{ url_for('travail',identifiant=t.id) }}">Consulter</a></td></tr>{% endfor %}</tbody></table></div>{% else %}<p class="empty">Aucun rapport d'entraînement.</p>{% endif %}</section>
+{% endblock %}

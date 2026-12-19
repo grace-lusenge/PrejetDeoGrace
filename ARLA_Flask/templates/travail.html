@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}Suivi d'entraînement{% endblock %}{% block section %}Suivi d'entraînement{% endblock %}
+{% block content %}
+<div class="heading"><div><h1>Suivi d'entraînement</h1><p>État du processus et journal du moteur ARLA.</p></div><a class="button secondary" href="{{ url_for('entrainement') }}">Retour</a></div>
+<section class="card" id="job" data-url="{{ url_for('suivi',identifiant=etat.id) }}" data-etat="{{ etat.etat }}"><div class="card-head"><h2 id="job-state" class="status {{ etat.etat }}">{{ etat.etat|replace('_',' ') }}</h2><span id="job-message">{{ etat.message }}</span></div><pre class="log" id="journal" aria-live="polite">Chargement du journal…</pre></section>
+{% if etat.mesures is defined %}<section class="card"><h2>Résultats de validation interne</h2>{% set mesures=etat.mesures %}{% include '_metrics.html' %}<p>Modèle enregistré : <code>{{ etat.modele }}</code></p><a class="button" href="{{ url_for('prediction') }}">Utiliser le modèle</a></section>{% endif %}
+{% if fichiers %}<section class="card"><h2>Fichiers produits</h2><div class="actions">{% for f in fichiers %}<a class="button secondary" href="{{ url_for('export_travail',identifiant=etat.id,nom=f) }}">{{ f }}</a>{% endfor %}</div></section>{% endif %}
+{% endblock %}

@@ -1,0 +1,20 @@
+﻿Parametre,Valeur
+a,0.5
+b,1.0
+batch_size,256
+device,cpu
+dropout,0.15
+epochs,100
+eta,0.5
+hidden_layers,"(128, 64)"
+kappa,0.9
+learning_rate,0.001
+mu,0.9
+n_jobs,4
+n_splits,5
+patience,15
+random_state,42
+regularisation,0.0001
+update_interval,1
+verbose,True
+warmup_epochs,5

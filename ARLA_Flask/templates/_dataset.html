@@ -1,0 +1,2 @@
+<label for="dataset">Jeu de données</label>
+<select name="dataset" id="dataset" required><option value="">Sélectionner un fichier</option>{% for j in jeux %}<option value="{{ j.id }}" {{ 'selected' if request.form.get('dataset')==j.id else '' }}>{{ j.nom }} · {{ j.lignes }} lignes</option>{% endfor %}</select>

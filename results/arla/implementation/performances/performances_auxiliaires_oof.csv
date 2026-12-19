@@ -1,0 +1,4 @@
+﻿Modele,Average_Precision_OOF
+HistGradientBoosting,0.8394664406531182
+XGBoost,0.8693492516293184
+LightGBM,0.8507556209993664

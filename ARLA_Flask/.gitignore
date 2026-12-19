@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+donnees/*
+modeles/*
+resultats/*
+exports/*
+!donnees/.gitkeep
+!modeles/.gitkeep
+!resultats/.gitkeep
+!exports/.gitkeep

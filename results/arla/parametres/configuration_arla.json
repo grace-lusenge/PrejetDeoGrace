@@ -1,0 +1,93 @@
+{
+    "identification": {
+        "nom": "Adaptive Robust Learning Algorithm",
+        "acronyme": "ARLA",
+        "version": "0.1.0",
+        "statut": "Prototype experimental",
+        "date": "2026-12-18T16:08:22.871570"
+    },
+    "pretraitement": {
+        "transformation": "signed_log",
+        "normalisation": "robuste",
+        "seuil_ecretage": 10.0,
+        "indicateurs_manquants": true
+    },
+    "pertinence": {
+        "methode": "information_mutuelle",
+        "nombre_voisins": 5,
+        "coefficient_valeurs": 0.5,
+        "coefficient_masques": 0.5,
+        "regularisation": 0.1
+    },
+    "atypicite": {
+        "tau": 3.5,
+        "gamma": 0.5
+    },
+    "incertitude": {
+        "methode": "Out-of-Fold",
+        "nombre_plis": 5,
+        "modeles_auxiliaires": [
+            "HistGradientBoosting",
+            "XGBoost",
+            "LightGBM"
+        ]
+    },
+    "qualite_informationnelle": {
+        "alpha": 1.0,
+        "beta": 0.5,
+        "gamma": 0.5,
+        "qualite_minimale": 0.2
+    },
+    "fiabilite_etiquettes": {
+        "delta": 0.5,
+        "fiabilite_minimale": 0.2,
+        "echelle_minimale": 0.05
+    },
+    "ponderation": {
+        "eta": 0.5,
+        "normalisation_intra_classe": true,
+        "normalisation_globale": true
+    },
+    "robustesse_individuelle": {
+        "q_min": 0.05,
+        "q_max": 0.7,
+        "coefficient_qualite": 0.2,
+        "coefficient_fiabilite": 0.7,
+        "coefficient_incertitude": 0.1
+    },
+    "fonction_perte": {
+        "nom": "ARLALoss",
+        "kappa": 0.9,
+        "regularisation_l2": 0.0001,
+        "reduction": "moyenne_des_pertes_ponderees"
+    },
+    "adaptation": {
+        "mu": 0.9,
+        "a": 0.5,
+        "b": 1.0,
+        "warmup_epochs": 5,
+        "update_interval": 1
+    },
+    "architecture": {
+        "couches_cachees": [
+            128,
+            64
+        ],
+        "activation": "ReLU",
+        "dropout": 0.15
+    },
+    "apprentissage": {
+        "optimiseur": "Adam",
+        "learning_rate": 0.001,
+        "batch_size": 256,
+        "epochs": 100,
+        "patience": 15,
+        "critere_selection": "Average_Precision"
+    },
+    "environnement": {
+        "random_state": 42,
+        "device": "cpu",
+        "nombre_threads": 4,
+        "version_pytorch": "2.16.0+cpu"
+    }
+}
